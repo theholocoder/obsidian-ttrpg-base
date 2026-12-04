@@ -1,0 +1,58 @@
+/*******************************************************************/
+/* Character Portraits
+/*******************************************************************/
+table.dataview td img[width] {
+  aspect-ratio: 1/1;
+  object-fit: cover !important;
+  object-position: top !important;
+  border-radius: 6px !important;
+}
+
+td[data-label="Portrait"] img:not([width]),
+.dataview.table-view th[data-label="Portrait"] ~ td img:not([width]),
+table.dataview td img:not([width]) {
+  width: 100% !important;
+  height: 250px !important;
+  object-fit: cover !important;
+  object-position: top !important;
+}
+
+/*******************************************************************/
+/* Narration blocks
+/*******************************************************************/
+[data-callout-metadata*="previously"] {
+  thead {
+    display: none;
+  }
+
+  tbody tr {
+    background-color: unset !important;
+  }
+}
+
+/*******************************************************************/
+/* Custom note types
+/*******************************************************************/
+.callout[data-callout="note"] {
+  --callout-icon: info;
+}
+
+.callout[data-callout="event"] {
+  --callout-color: #e84d4d;
+  --callout-icon: triangle-alert;
+}
+
+.callout[data-callout="loot"] {
+  --callout-color: #ffd200;
+  --callout-icon: hand-coins;
+}
+
+.callout[data-callout="character"] {
+  --callout-color: #db21d9;
+  --callout-icon: user-round;
+}
+
+.callout[data-callout="choice"] {
+  --callout-color: #71db0d;
+  --callout-icon: split;
+}

@@ -1,0 +1,9 @@
+{
+  "showRibbon": true,
+  "cssTheme": "ITS Theme",
+  "theme": "system",
+  "accentColor": "#b27b2e",
+  "enabledCssSnippets": [
+    "session"
+  ]
+}

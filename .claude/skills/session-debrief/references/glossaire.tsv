@@ -1,0 +1,13 @@
+# Corrections automatiques appliquées à tout le transcript (regex<TAB>remplacement), dans l'ordre.
+# Ajouter ici chaque erreur récurrente confirmée par le MJ. Sans tabulation, la correspondance est effacée ; un segment devenu vide est supprimé.
+# Les erreurs qui dépendent du contexte (fier/fire → Fear, hop/coupe → Hope…) se corrigent à la main, segment par segment.
+^Sous-titr.*$
+^Merci d'avoir regardé cette vidéo ?!?$
+\bGrimbo(?:ck|x|que)\b	Grimbok
+\bSiegfried\b	Sigfried
+\bFyr\b	Fear
+\b[Hh]oop\b	Hope
+\b[Ss]ports\b	spores
+\bnext\b	nex
+\bBull Beacon\b	Bolt Beacon
+\b[Oo]pen [Ff]ear\b	Open Fire

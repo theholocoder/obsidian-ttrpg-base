@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dungeon-breakers": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["tools/dungeon-breakers-mcp/src/server.ts"]
+    }
+  }
+}
